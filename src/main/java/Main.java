@@ -13,20 +13,20 @@ public class Main {
 		
 		Scanner sc = new Scanner(System.in);
 		
-        // ChromeOptions options = new ChromeOptions();
+        ChromeOptions options = new ChromeOptions();
 
-        // // Brave browser location
-        // options.setBinary(
-        //     "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"
-        // );
+        // Brave browser location
+        options.setBinary(
+            "C:\\Users\\CSE LAB 1\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"
+        );
 
-        // // Maximize browser
-        // options.addArguments("--start-maximized");
+        // Maximize browser
+        options.addArguments("--start-maximized");
 
-        // // Launch Brave
-        // WebDriver driver = new ChromeDriver(options);
+        // Launch Brave
+        WebDriver driver = new ChromeDriver(options);
 		
-		WebDriver driver = new ChromeDriver();
+		// WebDriver driver = new ChromeDriver();
 
 		driver.get("https://testautomationpractice.blogspot.com/");
 		System.out.println("Page opened");
@@ -57,7 +57,7 @@ public class Main {
 		WebElement animals = driver.findElement(By.xpath("//*[@id=\"animals\"]"));
 		Select animal = new Select(animals);
 		animal.selectByContainsVisibleText("Rabbit");
-		
+
 		System.out.println("Form filled successfully");
 		System.out.println("Press enter to close the browser");
 		sc.nextLine();
