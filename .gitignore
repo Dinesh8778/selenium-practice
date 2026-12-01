@@ -12,6 +12,7 @@ target/
 
 # VS Code settings (optional)
 .vscode/
+.sf/
 
 # Logs
 *.log
