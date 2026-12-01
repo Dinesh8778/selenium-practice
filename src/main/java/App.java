@@ -23,7 +23,7 @@ public class App {
 		Scanner sc = new Scanner(System.in);
 
 		ChromeOptions options = new ChromeOptions();
-		options.setBinary("C:\\Users\\CSE LAB 1\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe");
+		options.setBinary("C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe");
 		options.addArguments("--start-maximized");
 		WebDriver driver = new ChromeDriver(options);
 
@@ -149,6 +149,7 @@ public class App {
 		// System.out.println("Press Enter to Exit");
 		// sc.nextLine();
 		driver.quit();
+		driver.close();
 
 		sc.close();
 	}
