@@ -21,4 +21,25 @@
       <scope>test</scope>
   </dependency>
   </dependencies>
+
+  <!--to tell Maven to execute your tests using the native TestNG testing framework instead of selecting another test provider, such as JUnit. -->
+  <!-- Maven Surefire Plugin is a Maven plugin responsible for running your test cases. -->
+  <build>
+      <plugins>
+          <plugin>
+              <groupId>org.apache.maven.plugins</groupId>
+              <artifactId>maven-surefire-plugin</artifactId>
+              <version>3.5.4</version>
+              <dependencies>
+                  <dependency>
+                      <groupId>org.apache.maven.surefire</groupId>
+                      <artifactId>surefire-testng</artifactId>
+                      <version>3.5.4</version>
+                  </dependency>
+              </dependencies>
+          </plugin>
+      </plugins>
+  </build>
+
+
 </project>
