@@ -17,7 +17,7 @@ public class Main {
 
         // Brave browser location
         options.setBinary(
-            "C:\\Users\\CSE LAB 1\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"
+            "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"
         );
 
         // Maximize browser
