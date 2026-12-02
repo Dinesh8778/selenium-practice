@@ -1,3 +1,5 @@
+package learn;
+
 import java.time.Duration;
 import java.util.Scanner;
 
