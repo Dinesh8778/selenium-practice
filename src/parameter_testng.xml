@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Parameter Suite">
+
+    <test name="Parameter Testing">
+        <parameter name="url" value="https://google.com"/>
+        <parameter name="str" value="selenium"/>
+
+        <classes>
+            <class name="demo.ParameterGoogleTest"/>
+        </classes>
+    </test>
+
+</suite>
+
+<!-- test cmd -->
+<!-- mvn clean test "-Dsurefire.suiteXmlFiles=src/parameter_testng.xml" -->
