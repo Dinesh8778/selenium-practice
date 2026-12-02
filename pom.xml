@@ -1,45 +1,72 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
-  <modelVersion>4.0.0</modelVersion>
-  <groupId>hcl</groupId>
-  <artifactId>dinesh</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
-  <name>Archetype - dinesh</name>
-  <url>http://maven.apache.org</url>
-  <dependencies>
-  <!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
-	<dependency>
-	    <groupId>org.seleniumhq.selenium</groupId>
-	    <artifactId>selenium-java</artifactId>
-	    <version>4.54.0</version>
-	</dependency>
-  <!-- Source: https://mvnrepository.com/artifact/org.testng/testng -->
-  <dependency>
-      <groupId>org.testng</groupId>
-      <artifactId>testng</artifactId>
-      <version>7.12.0</version>
-      <scope>test</scope>
-  </dependency>
-  </dependencies>
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 
-  <!--to tell Maven to execute your tests using the native TestNG testing framework instead of selecting another test provider, such as JUnit. -->
-  <!-- Maven Surefire Plugin is a Maven plugin responsible for running your test cases. -->
-  <build>
-      <plugins>
-          <plugin>
-              <groupId>org.apache.maven.plugins</groupId>
-              <artifactId>maven-surefire-plugin</artifactId>
-              <version>3.5.4</version>
-              <dependencies>
-                  <dependency>
-                      <groupId>org.apache.maven.surefire</groupId>
-                      <artifactId>surefire-testng</artifactId>
-                      <version>3.5.4</version>
-                  </dependency>
-              </dependencies>
-          </plugin>
-      </plugins>
-  </build>
+    <modelVersion>4.0.0</modelVersion>
 
+    <groupId>hcl</groupId>
+    <artifactId>dinesh</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+
+    <name>Archetype - dinesh</name>
+    <url>http://maven.apache.org</url>
+
+    <!-- Java Configuration -->
+    <properties>
+        <maven.compiler.release>26</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <!-- Dependencies -->
+    <dependencies>
+    
+        <!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>4.54.0</version>
+        </dependency>
+
+        <!-- Source: https://mvnrepository.com/artifact/org.testng/testng -->
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>7.12.0</version>
+            <scope>test</scope>
+        </dependency>
+
+    </dependencies>
+
+    <!-- Build Configuration -->
+    <build>
+        <plugins>
+
+            <!-- Java Compiler Plugin -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.16.0</version>
+                <configuration>
+                    <release>26</release>
+                </configuration>
+            </plugin>
+
+            <!-- Maven Surefire Plugin for TestNG -->
+            <!--to tell Maven to execute your tests using the native TestNG testing framework instead of selecting another test provider, such as JUnit. -->
+            <!-- Maven Surefire Plugin is a Maven plugin responsible for running your test cases. -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.4</version>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.apache.maven.surefire</groupId>
+                        <artifactId>surefire-testng</artifactId>
+                        <version>3.5.4</version>
+                    </dependency>
+                </dependencies>
+            </plugin>
+
+        </plugins>
+    </build>
 
 </project>
