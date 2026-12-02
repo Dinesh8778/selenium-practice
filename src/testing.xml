@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="TestNG Testing">
+
+    <test name="Testing All Classes">
+        <classes>
+            <class name="demo.GoogleTest"/>
+            <class name="demo.TestNGBasic"/>
+
+            <class name="testNGfeatures.HandleException"/>
+            <class name="testNGfeatures.InvocationCount"/>
+            <class name="testNGfeatures.TestNGDependency"/>
+            <class name="testNGfeatures.TestNGValidation"/>
+        </classes>
+    </test>
+
+</suite>
+
+<!-- test cmd -->
+<!-- mvn clean test "-Dsurefire.suiteXmlFiles=src/testing.xml" -->
