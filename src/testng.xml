@@ -16,4 +16,4 @@
 </suite>
 
 <!-- test cmd -->
-<!-- mvn clean test "-Dsurefire.suiteXmlFiles=src/testing.xml" -->
+<!-- mvn clean test "-Dsurefire.suiteXmlFiles=src/testng.xml" -->
